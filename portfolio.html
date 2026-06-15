@@ -1,0 +1,893 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Portfolio | Build with Harry | 500+ Estimating Projects Completed</title>
+  <meta name="description"
+    content="View our portfolio of quantity surveying and estimating projects across the UK. Single room renovations, extensions, loft conversions, and commercial works." />
+  <meta name="keywords"
+    content="estimating portfolio, material takeoff examples, quantity surveying projects UK, builder cost estimate samples" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="images/favicon.ico" />
+  <link rel="shortcut icon" href="images/favicon.ico" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@700;800&display=swap"
+    rel="stylesheet" />
+
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body class="min-h-screen flex flex-col font-sans bg-[#F9FAFB] text-[#111827] antialiased">
+
+  <!-- NAVBAR -->
+  <header id="main-header"
+    class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-[#111827]/95 backdrop-blur-sm">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+
+        <!-- Logo -->
+        <a href="index.html" class="flex items-center gap-3 group flex-shrink-0">
+          <div class="relative">
+            <img src="images/sitelogo.png" alt="Build with Harry Logo" class="h-14 w-auto object-contain"
+              id="navbar-logo" />
+            <!-- Fallback Logo if PNG fails to load -->
+            <div id="navbar-logo-fallback" class="hidden items-center gap-2">
+              <div class="w-9 h-9 rounded bg-[#0980e4] flex items-center justify-center">
+                <i data-lucide="building-2" class="w-5 h-5 text-white"></i>
+              </div>
+            </div>
+          </div>
+          <!-- <div class="hidden sm:block">
+              <span class="block text-white font-bold text-lg leading-none tracking-tight group-hover:text-[#f6c004] transition-colors duration-200">
+                Build with Harry
+              </span>
+              <span class="block text-[#0980e4] text-xs font-medium tracking-widest uppercase mt-0.5">
+                Quantity Surveying
+              </span>
+            </div> -->
+        </a>
+
+        <!-- Desktop Navigation -->
+        <div class="hidden lg:flex items-center gap-1">
+          <a href="index.html"
+            class="relative px-4 py-2 text-sm font-medium transition-all duration-200 rounded-sm group text-gray-300 hover:text-white">
+            Home
+            <span
+              class="absolute bottom-0 left-1/2 -translate-x-1/2 h-0.5 bg-[#f6c004] transition-all duration-200 w-0 group-hover:w-full"></span>
+          </a>
+          <a href="about.html"
+            class="relative px-4 py-2 text-sm font-medium transition-all duration-200 rounded-sm group text-gray-300 hover:text-white">
+            About
+            <span
+              class="absolute bottom-0 left-1/2 -translate-x-1/2 h-0.5 bg-[#f6c004] transition-all duration-200 w-0 group-hover:w-full"></span>
+          </a>
+          <a href="services.html"
+            class="relative px-4 py-2 text-sm font-medium transition-all duration-200 rounded-sm group text-gray-300 hover:text-white">
+            Services
+            <span
+              class="absolute bottom-0 left-1/2 -translate-x-1/2 h-0.5 bg-[#f6c004] transition-all duration-200 w-0 group-hover:w-full"></span>
+          </a>
+          <a href="portfolio.html"
+            class="relative px-4 py-2 text-sm font-medium transition-all duration-200 rounded-sm group text-[#f6c004]">
+            Portfolio
+            <span
+              class="absolute bottom-0 left-1/2 -translate-x-1/2 h-0.5 bg-[#f6c004] transition-all duration-200 w-full"></span>
+          </a>
+          <a href="contact.html"
+            class="relative px-4 py-2 text-sm font-medium transition-all duration-200 rounded-sm group text-gray-300 hover:text-white">
+            Contact
+            <span
+              class="absolute bottom-0 left-1/2 -translate-x-1/2 h-0.5 bg-[#f6c004] transition-all duration-200 w-0 group-hover:w-full"></span>
+          </a>
+        </div>
+
+        <!-- Desktop CTA -->
+        <div class="hidden lg:flex items-center gap-4">
+          <a href="tel:+447988527676"
+            class="inline-flex items-center gap-2 bg-[#f6c004] hover:bg-[#e0b000] text-black text-sm font-bold px-5 py-2.5 rounded transition-all duration-200 tracking-wide shadow-lg shadow-[#f6c004]/20 hover:shadow-[#f6c004]/30">
+            <!-- <i data-lucide="phone" class="w-3.5 h-3.5 text-black"></i>-->
+            Call us: +44 7988 527676
+          </a>
+        </div>
+
+        <!-- Mobile menu button -->
+        <button id="mobile-menu-btn" class="lg:hidden text-gray-300 hover:text-white p-2 rounded transition-colors"
+          aria-label="Toggle menu">
+          <i data-lucide="menu" id="menu-icon" class="w-6 h-6"></i>
+          <i data-lucide="x" id="close-icon" class="w-6 h-6 hidden"></i>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="lg:hidden hidden transition-all duration-300 overflow-hidden max-h-0 opacity-0">
+      <div class="bg-[#0d1421] border-t border-white/5 px-4 py-4 space-y-1">
+        <a href="index.html"
+          class="block px-4 py-3 text-sm font-medium rounded transition-all duration-200 text-gray-300 hover:text-white hover:bg-white/5">
+          Home
+        </a>
+        <a href="about.html"
+          class="block px-4 py-3 text-sm font-medium rounded transition-all duration-200 text-gray-300 hover:text-white hover:bg-white/5">
+          About
+        </a>
+        <a href="services.html"
+          class="block px-4 py-3 text-sm font-medium rounded transition-all duration-200 text-gray-300 hover:text-white hover:bg-white/5">
+          Services
+        </a>
+        <a href="portfolio.html"
+          class="block px-4 py-3 text-sm font-medium rounded transition-all duration-200 text-[#f6c004] bg-[#f6c004]/10">
+          Portfolio
+        </a>
+        <a href="contact.html"
+          class="block px-4 py-3 text-sm font-medium rounded transition-all duration-200 text-gray-300 hover:text-white hover:bg-white/5">
+          Contact
+        </a>
+        <div class="pt-3 border-t border-white/10 mt-3">
+          <a href="tel:+447988527676"
+            class="block bg-[#f6c004] hover:bg-[#e0b000] text-black text-sm font-bold px-5 py-3 rounded text-center transition-all duration-200">
+            Call us: +44 7988 527676
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main class="flex-1">
+
+    <!-- Page Header -->
+    <section class="bg-[#111827] pt-32 pb-16 relative overflow-hidden">
+      <div class="absolute inset-0 opacity-5"
+        style="background-image: url(&quot;data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E&quot;)">
+      </div>
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="flex items-center gap-3 mb-4">
+          <span class="h-px w-8 bg-[#f6c004]"></span>
+          <span class="text-[#f6c004] text-xs font-bold tracking-widest uppercase">Portfolio</span>
+        </div>
+        <h1 class="text-4xl sm:text-5xl font-extrabold text-white leading-tight mb-4 max-w-3xl">
+          500+ Projects Delivered Across the UK
+        </h1>
+        <p class="text-gray-400 text-lg max-w-2xl leading-relaxed">
+          A showcase of our material takeoff and quantity surveying work from single room alterations to large scale
+          commercial developments across England, Scotland, and Wales.
+        </p>
+      </div>
+    </section>
+
+    <!-- Stats Row -->
+    <section class="py-10 bg-white border-b border-gray-100">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-6 text-center">
+          <div>
+            <div class="text-[#0980e4] text-3xl font-extrabold mb-1">500+</div>
+            <div class="text-gray-500 text-sm font-medium">Projects Completed</div>
+          </div>
+          <div>
+            <div class="text-[#0980e4] text-3xl font-extrabold mb-1">£50M+</div>
+            <div class="text-gray-500 text-sm font-medium">Contract Value Supported</div>
+          </div>
+          <div>
+            <div class="text-[#0980e4] text-3xl font-extrabold mb-1">12+</div>
+            <div class="text-gray-500 text-sm font-medium">UK Regions Covered</div>
+          </div>
+          <div>
+            <div class="text-[#0980e4] text-3xl font-extrabold mb-1">48hrs</div>
+            <div class="text-gray-500 text-sm font-medium">Average Delivery</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Category Filter -->
+    <section class="py-8 bg-[#F9FAFB] border-b border-gray-100 sticky top-20 z-30 bg-white/95 backdrop-blur-sm">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-wrap gap-2" id="portfolio-filters">
+          <button data-filter="all"
+            class="portfolio-tab px-4 py-2 rounded-full text-sm font-medium transition-all duration-200 border bg-[#0980e4] text-white border-[#0980e4]">
+            All Projects
+          </button>
+          <button data-filter="small"
+            class="portfolio-tab px-4 py-2 rounded-full text-sm font-medium transition-all duration-200 border border-gray-200 text-gray-600 hover:border-[#0980e4] hover:text-[#0980e4] hover:bg-[#0980e4]/5">
+            Small Works
+          </button>
+          <button data-filter="extension"
+            class="portfolio-tab px-4 py-2 rounded-full text-sm font-medium transition-all duration-200 border border-gray-200 text-gray-600 hover:border-[#0980e4] hover:text-[#0980e4] hover:bg-[#0980e4]/5">
+            Extensions
+          </button>
+          <button data-filter="loft"
+            class="portfolio-tab px-4 py-2 rounded-full text-sm font-medium transition-all duration-200 border border-gray-200 text-gray-600 hover:border-[#0980e4] hover:text-[#0980e4] hover:bg-[#0980e4]/5">
+            Loft Conversions
+          </button>
+          <button data-filter="newbuild"
+            class="portfolio-tab px-4 py-2 rounded-full text-sm font-medium transition-all duration-200 border border-gray-200 text-gray-600 hover:border-[#0980e4] hover:text-[#0980e4] hover:bg-[#0980e4]/5">
+            New Build
+          </button>
+          <button data-filter="commercial"
+            class="portfolio-tab px-4 py-2 rounded-full text-sm font-medium transition-all duration-200 border border-gray-200 text-gray-600 hover:border-[#0980e4] hover:text-[#0980e4] hover:bg-[#0980e4]/5">
+            Commercial
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Grid -->
+    <section class="py-14">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="portfolio-grid">
+
+          <!-- Project 1 -->
+          <div data-category="loft"
+            class="portfolio-item bg-white rounded-xl border border-gray-100 overflow-hidden hover:border-[#0980e4]/30 hover:shadow-xl transition-all duration-300 group flex flex-col">
+            <div class="relative aspect-[16/9] overflow-hidden bg-[#1a2744]">
+              <img src="images/portfolio-loft.jpg" alt="Loft Conversion Takeoff"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-90 group-hover:opacity-100" />
+              <div class="absolute inset-0 bg-gradient-to-t from-[#111827]/80 via-transparent to-transparent"></div>
+              <div class="absolute top-3 left-3">
+                <span class="bg-[#0980e4] text-white text-xs font-bold px-3 py-1.5 rounded-full">
+                  Loft Conversion
+                </span>
+              </div>
+              <div class="absolute top-3 right-3">
+                <span class="bg-black/60 backdrop-blur-sm text-white text-xs font-semibold px-3 py-1.5 rounded-full">
+                  38m²
+                </span>
+              </div>
+            </div>
+            <div class="p-6 flex flex-col flex-1">
+              <div class="flex items-start justify-between gap-3 mb-2">
+                <h3
+                  class="text-[#111827] font-bold text-base leading-tight group-hover:text-[#0980e4] transition-colors">
+                  Loft Conversion Takeoff
+                </h3>
+                <i data-lucide="external-link"
+                  class="text-gray-300 group-hover:text-[#0980e4] flex-shrink-0 mt-0.5 transition-colors w-3.5 h-3.5"></i>
+              </div>
+              <p class="text-gray-500 text-sm leading-relaxed mb-4 flex-1">
+                Dormer loft conversion with full structural frame takeoff, roof works, internal fit out schedule.
+              </p>
+              <div class="flex flex-wrap gap-1.5 pt-3 border-t border-gray-50">
+                <span
+                  class="flex items-center gap-1 text-xs text-gray-500 bg-gray-50 border border-gray-100 px-2.5 py-1 rounded-full">
+                  <i data-lucide="tag" class="w-2.5 h-2.5"></i>
+                  Material Takeoff
+                </span>
+                <span
+                  class="flex items-center gap-1 text-xs text-gray-500 bg-gray-50 border border-gray-100 px-2.5 py-1 rounded-full">
+                  <i data-lucide="tag" class="w-2.5 h-2.5"></i>
+                  Structural
+                </span>
+                <span
+                  class="flex items-center gap-1 text-xs text-gray-500 bg-gray-50 border border-gray-100 px-2.5 py-1 rounded-full">
+                  <i data-lucide="tag" class="w-2.5 h-2.5"></i>
+                  Residential
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div data-category="extension"
+            class="portfolio-item bg-white rounded-xl border border-gray-100 overflow-hidden hover:border-[#0980e4]/30 hover:shadow-xl transition-all duration-300 group flex flex-col">
+            <div class="relative aspect-[16/9] overflow-hidden bg-[#1a2744]">
+              <img src="images/portfolio-extension.jpg" alt="Rear Extension Estimating"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-90 group-hover:opacity-100" />
+              <div class="absolute inset-0 bg-gradient-to-t from-[#111827]/80 via-transparent to-transparent"></div>
+              <div class="absolute top-3 left-3">
+                <span class="bg-[#0980e4] text-white text-xs font-bold px-3 py-1.5 rounded-full">
+                  Single Storey Extension
+                </span>
+              </div>
+              <div class="absolute top-3 right-3">
+                <span class="bg-black/60 backdrop-blur-sm text-white text-xs font-semibold px-3 py-1.5 rounded-full">
+                  24m²
+                </span>
+              </div>
+            </div>
+            <div class="p-6 flex flex-col flex-1">
+              <div class="flex items-start justify-between gap-3 mb-2">
+                <h3
+                  class="text-[#111827] font-bold text-base leading-tight group-hover:text-[#0980e4] transition-colors">
+                  Rear Extension Estimating
+                </h3>
+                <i data-lucide="external-link"
+                  class="text-gray-300 group-hover:text-[#0980e4] flex-shrink-0 mt-0.5 transition-colors w-3.5 h-3.5"></i>
+              </div>
+              <p class="text-gray-500 text-sm leading-relaxed mb-4 flex-1">
+                Single storey rear kitchen extension, lantern roof, full material schedule for tender submission.
+              </p>
+              <div class="flex flex-wrap gap-1.5 pt-3 border-t border-gray-50">
+                <span
+                  class="flex items-center gap-1 text-xs text-gray-500 bg-gray-50 border border-gray-100 px-2.5 py-1 rounded-full">
+                  <i data-lucide="tag" class="w-2.5 h-2.5"></i>
+                  Schedule of Quantities
+                </span>
+                <span
+                  class="flex items-center gap-1 text-xs text-gray-500 bg-gray-50 border border-gray-100 px-2.5 py-1 rounded-full">
+                  <i data-lucide="tag" class="w-2.5 h-2.5"></i>
+                  Extension
+                </span>
+                <span
+                  class="flex items-center gap-1 text-xs text-gray-500 bg-gray-50 border border-gray-100 px-2.5 py-1 rounded-full">
+                  <i data-lucide="tag" class="w-2.5 h-2.5"></i>
+                  Residential
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3 -->
+          <div data-category="newbuild"
+            class="portfolio-item bg-white rounded-xl border border-gray-100 overflow-hidden hover:border-[#0980e4]/30 hover:shadow-xl transition-all duration-300 group flex flex-col">
+            <div class="relative aspect-[16/9] overflow-hidden bg-[#0d1f3c]">
+              <img src="images/portfolio-newbuild.jpg" alt="New-Build Residential Unit"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-90 group-hover:opacity-100" />
+              <div class="absolute inset-0 bg-gradient-to-t from-[#111827]/80 via-transparent to-transparent"></div>
+              <div class="absolute top-3 left-3">
+                <span class="bg-[#0980e4] text-white text-xs font-bold px-3 py-1.5 rounded-full">
+                  New Build Residential
+                </span>
+              </div>
+              <div class="absolute top-3 right-3">
+                <span class="bg-black/60 backdrop-blur-sm text-white text-xs font-semibold px-3 py-1.5 rounded-full">
+                  185m²
+                </span>
+              </div>
+            </div>
+            <div class="p-6 flex flex-col flex-1">
+              <div class="flex items-start justify-between gap-3 mb-2">
+                <h3
+                  class="text-[#111827] font-bold text-base leading-tight group-hover:text-[#0980e4] transition-colors">
+                  New Build Residential Unit
+                </h3>
+                <i data-lucide="external-link"
+                  class="text-gray-300 group-hover:text-[#0980e4] flex-shrink-0 mt-0.5 transition-colors w-3.5 h-3.5"></i>
+              </div>
+              <p class="text-gray-500 text-sm leading-relaxed mb-4 flex-1">
+                Full new build takeoff across 4 bed detached dwelling including groundworks, superstructure, roof, and
+                internal.
+              </p>
+              <div class="flex flex-wrap gap-1.5 pt-3 border-t border-gray-50">
+                <span
+                  class="flex items-center gap-1 text-xs text-gray-500 bg-gray-50 border border-gray-100 px-2.5 py-1 rounded-full">
+                  <i data-lucide="tag" class="w-2.5 h-2.5"></i>
+                  Full BQ
+                </span>
+                <span
+                  class="flex items-center gap-1 text-xs text-gray-500 bg-gray-50 border border-gray-100 px-2.5 py-1 rounded-full">
+                  <i data-lucide="tag" class="w-2.5 h-2.5"></i>
+                  New Build
+                </span>
+                <span
+                  class="flex items-center gap-1 text-xs text-gray-500 bg-gray-50 border border-gray-100 px-2.5 py-1 rounded-full">
+                  <i data-lucide="tag" class="w-2.5 h-2.5"></i>
+                  Main Contractor
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 4 -->
+          <div data-category="commercial"
+            class="portfolio-item bg-white rounded-xl border border-gray-100 overflow-hidden hover:border-[#0980e4]/30 hover:shadow-xl transition-all duration-300 group flex flex-col">
+            <div class="relative aspect-[16/9] overflow-hidden bg-[#111827]">
+              <img src="images/portfolio-commercial.jpg" alt="Commercial Office Fit-Out"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-90 group-hover:opacity-100" />
+              <div class="absolute inset-0 bg-gradient-to-t from-[#111827]/80 via-transparent to-transparent"></div>
+              <div class="absolute top-3 left-3">
+                <span class="bg-[#0980e4] text-white text-xs font-bold px-3 py-1.5 rounded-full">
+                  Commercial Fit Out
+                </span>
+              </div>
+              <div class="absolute top-3 right-3">
+                <span class="bg-black/60 backdrop-blur-sm text-white text-xs font-semibold px-3 py-1.5 rounded-full">
+                  650m²
+                </span>
+              </div>
+            </div>
+            <div class="p-6 flex flex-col flex-1">
+              <div class="flex items-start justify-between gap-3 mb-2">
+                <h3
+                  class="text-[#111827] font-bold text-base leading-tight group-hover:text-[#0980e4] transition-colors">
+                  Commercial Office Fit Out
+                </h3>
+                <i data-lucide="external-link"
+                  class="text-gray-300 group-hover:text-[#0980e4] flex-shrink-0 mt-0.5 transition-colors w-3.5 h-3.5"></i>
+              </div>
+              <p class="text-gray-500 text-sm leading-relaxed mb-4 flex-1">
+                Cat B office fit out takeoff partitioning, suspended ceiling, raised floor, joinery. Full package split.
+              </p>
+              <div class="flex flex-wrap gap-1.5 pt-3 border-t border-gray-50">
+                <span
+                  class="flex items-center gap-1 text-xs text-gray-500 bg-gray-50 border border-gray-100 px-2.5 py-1 rounded-full">
+                  <i data-lucide="tag" class="w-2.5 h-2.5"></i>
+                  Commercial BQ
+                </span>
+                <span
+                  class="flex items-center gap-1 text-xs text-gray-500 bg-gray-50 border border-gray-100 px-2.5 py-1 rounded-full">
+                  <i data-lucide="tag" class="w-2.5 h-2.5"></i>
+                  Office Fit Out
+                </span>
+                <span
+                  class="flex items-center gap-1 text-xs text-gray-500 bg-gray-50 border border-gray-100 px-2.5 py-1 rounded-full">
+                  <i data-lucide="tag" class="w-2.5 h-2.5"></i>
+                  Cat B
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 5 -->
+          <div data-category="extension"
+            class="portfolio-item bg-white rounded-xl border border-gray-100 overflow-hidden hover:border-[#0980e4]/30 hover:shadow-xl transition-all duration-300 group flex flex-col">
+            <div class="relative aspect-[16/9] overflow-hidden bg-[#1a2744]">
+              <img
+                src="https://images.pexels.com/photos/28111458/pexels-photo-28111458.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200"
+                alt="Hip-to-Gable Loft Conversion"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-90 group-hover:opacity-100" />
+              <div class="absolute inset-0 bg-gradient-to-t from-[#111827]/80 via-transparent to-transparent"></div>
+              <div class="absolute top-3 left-3">
+                <span class="bg-[#0980e4] text-white text-xs font-bold px-3 py-1.5 rounded-full">
+                  Loft Conversion
+                </span>
+              </div>
+              <div class="absolute top-3 right-3">
+                <span class="bg-black/60 backdrop-blur-sm text-white text-xs font-semibold px-3 py-1.5 rounded-full">
+                  42m²
+                </span>
+              </div>
+            </div>
+            <div class="p-6 flex flex-col flex-1">
+              <div class="flex items-start justify-between gap-3 mb-2">
+                <h3
+                  class="text-[#111827] font-bold text-base leading-tight group-hover:text-[#0980e4] transition-colors">
+                  Hip to Gable Loft Conversion
+                </h3>
+                <i data-lucide="external-link"
+                  class="text-gray-300 group-hover:text-[#0980e4] flex-shrink-0 mt-0.5 transition-colors w-3.5 h-3.5"></i>
+              </div>
+              <p class="text-gray-500 text-sm leading-relaxed mb-4 flex-1">
+                Hip to gable structural conversion with rear dormer, Velux windows, staircase and landing package.
+              </p>
+              <div class="flex flex-wrap gap-1.5 pt-3 border-t border-gray-50">
+                <span
+                  class="flex items-center gap-1 text-xs text-gray-500 bg-gray-50 border border-gray-100 px-2.5 py-1 rounded-full">
+                  <i data-lucide="tag" class="w-2.5 h-2.5"></i>
+                  Loft Conversion
+                </span>
+                <span
+                  class="flex items-center gap-1 text-xs text-gray-500 bg-gray-50 border border-gray-100 px-2.5 py-1 rounded-full">
+                  <i data-lucide="tag" class="w-2.5 h-2.5"></i>
+                  Structural
+                </span>
+                <span
+                  class="flex items-center gap-1 text-xs text-gray-500 bg-gray-50 border border-gray-100 px-2.5 py-1 rounded-full">
+                  <i data-lucide="tag" class="w-2.5 h-2.5"></i>
+                  Residential
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 6 -->
+          <div data-category="small"
+            class="portfolio-item bg-white rounded-xl border border-gray-100 overflow-hidden hover:border-[#0980e4]/30 hover:shadow-xl transition-all duration-300 group flex flex-col">
+            <div class="relative aspect-[16/9] overflow-hidden bg-[#1a2744]">
+              <img
+                src="https://images.pexels.com/photos/4458205/pexels-photo-4458205.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200"
+                alt="Chimney Breast Removal Takeoff"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-90 group-hover:opacity-100" />
+              <div class="absolute inset-0 bg-gradient-to-t from-[#111827]/80 via-transparent to-transparent"></div>
+              <div class="absolute top-3 left-3">
+                <span class="bg-[#0980e4] text-white text-xs font-bold px-3 py-1.5 rounded-full">
+                  Structural Alteration
+                </span>
+              </div>
+            </div>
+            <div class="p-6 flex flex-col flex-1">
+              <div class="flex items-start justify-between gap-3 mb-2">
+                <h3
+                  class="text-[#111827] font-bold text-base leading-tight group-hover:text-[#0980e4] transition-colors">
+                  Chimney Breast Removal Takeoff
+                </h3>
+                <i data-lucide="external-link"
+                  class="text-gray-300 group-hover:text-[#0980e4] flex-shrink-0 mt-0.5 transition-colors w-3.5 h-3.5"></i>
+              </div>
+              <p class="text-gray-500 text-sm leading-relaxed mb-4 flex-1">
+                Full chimney breast removal across 3 floors RSJ sizing, padstone, temporary support works,
+                reinstatement.
+              </p>
+              <div class="flex flex-wrap gap-1.5 pt-3 border-t border-gray-50">
+                <span
+                  class="flex items-center gap-1 text-xs text-gray-500 bg-gray-50 border border-gray-100 px-2.5 py-1 rounded-full">
+                  <i data-lucide="tag" class="w-2.5 h-2.5"></i>
+                  Structural Takeoff
+                </span>
+                <span
+                  class="flex items-center gap-1 text-xs text-gray-500 bg-gray-50 border border-gray-100 px-2.5 py-1 rounded-full">
+                  <i data-lucide="tag" class="w-2.5 h-2.5"></i>
+                  Small Works
+                </span>
+                <span
+                  class="flex items-center gap-1 text-xs text-gray-500 bg-gray-50 border border-gray-100 px-2.5 py-1 rounded-full">
+                  <i data-lucide="tag" class="w-2.5 h-2.5"></i>
+                  Residential
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 7 -->
+          <div data-category="newbuild"
+            class="portfolio-item bg-white rounded-xl border border-gray-100 overflow-hidden hover:border-[#0980e4]/30 hover:shadow-xl transition-all duration-300 group flex flex-col">
+            <div class="relative aspect-[16/9] overflow-hidden bg-[#0d1f3c]">
+              <img
+                src="https://images.pexels.com/photos/12008095/pexels-photo-12008095.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200"
+                alt="Multi-Plot Development Estimating"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-90 group-hover:opacity-100" />
+              <div class="absolute inset-0 bg-gradient-to-t from-[#111827]/80 via-transparent to-transparent"></div>
+              <div class="absolute top-3 left-3">
+                <span class="bg-[#0980e4] text-white text-xs font-bold px-3 py-1.5 rounded-full">
+                  New Build Development
+                </span>
+              </div>
+              <div class="absolute top-3 right-3">
+                <span class="bg-black/60 backdrop-blur-sm text-white text-xs font-semibold px-3 py-1.5 rounded-full">
+                  960m²
+                </span>
+              </div>
+            </div>
+            <div class="p-6 flex flex-col flex-1">
+              <div class="flex items-start justify-between gap-3 mb-2">
+                <h3
+                  class="text-[#111827] font-bold text-base leading-tight group-hover:text-[#0980e4] transition-colors">
+                  Multi Plot Development Estimating
+                </h3>
+                <i data-lucide="external-link"
+                  class="text-gray-300 group-hover:text-[#0980e4] flex-shrink-0 mt-0.5 transition-colors w-3.5 h-3.5"></i>
+              </div>
+              <p class="text-gray-500 text-sm leading-relaxed mb-4 flex-1">
+                6-unit new build residential scheme full elemental breakdown per plot with procurement schedule.
+              </p>
+              <div class="flex flex-wrap gap-1.5 pt-3 border-t border-gray-50">
+                <span
+                  class="flex items-center gap-1 text-xs text-gray-500 bg-gray-50 border border-gray-100 px-2.5 py-1 rounded-full">
+                  <i data-lucide="tag" class="w-2.5 h-2.5"></i>
+                  Multi-Unit
+                </span>
+                <span
+                  class="flex items-center gap-1 text-xs text-gray-500 bg-gray-50 border border-gray-100 px-2.5 py-1 rounded-full">
+                  <i data-lucide="tag" class="w-2.5 h-2.5"></i>
+                  New Build
+                </span>
+                <span
+                  class="flex items-center gap-1 text-xs text-gray-500 bg-gray-50 border border-gray-100 px-2.5 py-1 rounded-full">
+                  <i data-lucide="tag" class="w-2.5 h-2.5"></i>
+                  Developer
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 8 -->
+          <div data-category="commercial"
+            class="portfolio-item bg-white rounded-xl border border-gray-100 overflow-hidden hover:border-[#0980e4]/30 hover:shadow-xl transition-all duration-300 group flex flex-col">
+            <div class="relative aspect-[16/9] overflow-hidden bg-[#111827]">
+              <img
+                src="https://images.pexels.com/photos/4832564/pexels-photo-4832564.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200"
+                alt="Warehouse Structural Framework"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-90 group-hover:opacity-100" />
+              <div class="absolute inset-0 bg-gradient-to-t from-[#111827]/80 via-transparent to-transparent"></div>
+              <div class="absolute top-3 left-3">
+                <span class="bg-[#0980e4] text-white text-xs font-bold px-3 py-1.5 rounded-full">
+                  Commercial Warehouse
+                </span>
+              </div>
+              <div class="absolute top-3 right-3">
+                <span class="bg-black/60 backdrop-blur-sm text-white text-xs font-semibold px-3 py-1.5 rounded-full">
+                  1,200m²
+                </span>
+              </div>
+            </div>
+            <div class="p-6 flex flex-col flex-1">
+              <div class="flex items-start justify-between gap-3 mb-2">
+                <h3
+                  class="text-[#111827] font-bold text-base leading-tight group-hover:text-[#0980e4] transition-colors">
+                  Warehouse Structural Framework
+                </h3>
+                <i data-lucide="external-link"
+                  class="text-gray-300 group-hover:text-[#0980e4] flex-shrink-0 mt-0.5 transition-colors w-3.5 h-3.5"></i>
+              </div>
+              <p class="text-gray-500 text-sm leading-relaxed mb-4 flex-1">
+                Commercial steel portal frame warehouse quantification steelwork, cladding, concrete slab, doors and
+                loading bays.
+              </p>
+              <div class="flex flex-wrap gap-1.5 pt-3 border-t border-gray-50">
+                <span
+                  class="flex items-center gap-1 text-xs text-gray-500 bg-gray-50 border border-gray-100 px-2.5 py-1 rounded-full">
+                  <i data-lucide="tag" class="w-2.5 h-2.5"></i>
+                  Commercial BQ
+                </span>
+                <span
+                  class="flex items-center gap-1 text-xs text-gray-500 bg-gray-50 border border-gray-100 px-2.5 py-1 rounded-full">
+                  <i data-lucide="tag" class="w-2.5 h-2.5"></i>
+                  Warehouse
+                </span>
+                <span
+                  class="flex items-center gap-1 text-xs text-gray-500 bg-gray-50 border border-gray-100 px-2.5 py-1 rounded-full">
+                  <i data-lucide="tag" class="w-2.5 h-2.5"></i>
+                  Structural Steel
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 9 -->
+          <div data-category="extension"
+            class="portfolio-item bg-white rounded-xl border border-gray-100 overflow-hidden hover:border-[#0980e4]/30 hover:shadow-xl transition-all duration-300 group flex flex-col">
+            <div class="relative aspect-[16/9] overflow-hidden bg-[#1a2744]">
+              <img
+                src="https://images.pexels.com/photos/8082324/pexels-photo-8082324.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200"
+                alt="Two-Storey Side Extension"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-90 group-hover:opacity-100" />
+              <div class="absolute inset-0 bg-gradient-to-t from-[#111827]/80 via-transparent to-transparent"></div>
+              <div class="absolute top-3 left-3">
+                <span class="bg-[#0980e4] text-white text-xs font-bold px-3 py-1.5 rounded-full">
+                  Multi Storey Extension
+                </span>
+              </div>
+              <div class="absolute top-3 right-3">
+                <span class="bg-black/60 backdrop-blur-sm text-white text-xs font-semibold px-3 py-1.5 rounded-full">
+                  54m²
+                </span>
+              </div>
+            </div>
+            <div class="p-6 flex flex-col flex-1">
+              <div class="flex items-start justify-between gap-3 mb-2">
+                <h3
+                  class="text-[#111827] font-bold text-base leading-tight group-hover:text-[#0980e4] transition-colors">
+                  Two Storey Side Extension
+                </h3>
+                <i data-lucide="external-link"
+                  class="text-gray-300 group-hover:text-[#0980e4] flex-shrink-0 mt-0.5 transition-colors w-3.5 h-3.5"></i>
+              </div>
+              <p class="text-gray-500 text-sm leading-relaxed mb-4 flex-1">
+                Two storey side extension takeoff across all trades foundation, cavity wall, roof, windows, first fix
+                and second fix.
+              </p>
+              <div class="flex flex-wrap gap-1.5 pt-3 border-t border-gray-50">
+                <span
+                  class="flex items-center gap-1 text-xs text-gray-500 bg-gray-50 border border-gray-100 px-2.5 py-1 rounded-full">
+                  <i data-lucide="tag" class="w-2.5 h-2.5"></i>
+                  Extension
+                </span>
+                <span
+                  class="flex items-center gap-1 text-xs text-gray-500 bg-gray-50 border border-gray-100 px-2.5 py-1 rounded-full">
+                  <i data-lucide="tag" class="w-2.5 h-2.5"></i>
+                  Two-Storey
+                </span>
+                <span
+                  class="flex items-center gap-1 text-xs text-gray-500 bg-gray-50 border border-gray-100 px-2.5 py-1 rounded-full">
+                  <i data-lucide="tag" class="w-2.5 h-2.5"></i>
+                  Full Takeoff
+                </span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="py-16 bg-[#111827]">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h2 class="text-3xl font-extrabold text-white mb-4">
+          Need an Accurate Estimating Partner for Your Next Tender?
+        </h2>
+        <p class="text-gray-400 text-lg mb-8">
+          Submit your project drawings today and get a full schedule of quantities delivered in 48 hours.
+        </p>
+        <a href="contact.html"
+          class="inline-flex items-center gap-2 bg-[#f6c004] hover:bg-[#e0b000] text-black font-bold px-10 py-4 rounded text-sm tracking-wide transition-all duration-200 shadow-xl">
+          Submit Drawings Now
+          <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#0d1421] border-t border-white/5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-12">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+
+        <!-- Brand Column -->
+        <div class="lg:col-span-1">
+          <a href="index.html" class="inline-flex items-center gap-3 mb-5 group">
+            <!-- <img
+                src="images/logo.png"
+                alt="Build with Harry"
+                class="h-10 w-auto object-contain brightness-90 group-hover:brightness-100 transition-all"
+                id="footer-logo"
+              /> -->
+            <div>
+              <span class="block text-white font-bold text-base leading-tight">
+                Build with Harry
+              </span>
+              <span class="block text-[#0980e4] text-xs font-medium tracking-widest uppercase">
+                QS & Estimating
+              </span>
+            </div>
+          </a>
+          <p class="text-gray-400 text-sm leading-relaxed mb-6">
+            Precision Estimating for UK Builders.
+            <br />
+            Accurate material takeoffs and quantity surveying so your quotes win jobs without eating into your margins.
+          </p>
+          <div class="flex flex-wrap gap-2">
+            <span
+              class="bg-[#0980e4]/10 border border-[#0980e4]/20 text-[#0980e4] text-xs font-medium px-3 py-1.5 rounded-full">
+              500+ Projects
+            </span>
+            <span
+              class="bg-[#f6c004]/10 border border-[#f6c004]/20 text-[#f6c004] text-xs font-medium px-3 py-1.5 rounded-full">
+              98% Accuracy
+            </span>
+          </div>
+        </div>
+
+        <!-- Navigation -->
+        <div>
+          <h4 class="text-white font-semibold text-sm uppercase tracking-widest mb-5 pb-3 border-b border-white/10">
+            Navigation
+          </h4>
+          <ul class="space-y-3">
+            <li>
+              <a href="index.html"
+                class="text-gray-400 hover:text-white text-sm transition-colors duration-200 flex items-center gap-1.5 group">
+                <span class="w-1 h-1 rounded-full bg-[#0980e4] group-hover:bg-[#f6c004] transition-colors"></span>
+                Home
+              </a>
+            </li>
+            <li>
+              <a href="about.html"
+                class="text-gray-400 hover:text-white text-sm transition-colors duration-200 flex items-center gap-1.5 group">
+                <span class="w-1 h-1 rounded-full bg-[#0980e4] group-hover:bg-[#f6c004] transition-colors"></span>
+                About Us
+              </a>
+            </li>
+            <li>
+              <a href="services.html"
+                class="text-gray-400 hover:text-white text-sm transition-colors duration-200 flex items-center gap-1.5 group">
+                <span class="w-1 h-1 rounded-full bg-[#0980e4] group-hover:bg-[#f6c004] transition-colors"></span>
+                Services
+              </a>
+            </li>
+            <li>
+              <a href="portfolio.html"
+                class="text-gray-400 hover:text-white text-sm transition-colors duration-200 flex items-center gap-1.5 group">
+                <span class="w-1 h-1 rounded-full bg-[#0980e4] group-hover:bg-[#f6c004] transition-colors"></span>
+                Portfolio
+              </a>
+            </li>
+            <li>
+              <a href="contact.html"
+                class="text-gray-400 hover:text-white text-sm transition-colors duration-200 flex items-center gap-1.5 group">
+                <span class="w-1 h-1 rounded-full bg-[#0980e4] group-hover:bg-[#f6c004] transition-colors"></span>
+                Contact
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Services -->
+        <div>
+          <h4 class="text-white font-semibold text-sm uppercase tracking-widest mb-5 pb-3 border-b border-white/10">
+            Services
+          </h4>
+          <ul class="space-y-3">
+            <li>
+              <a href="services.html"
+                class="text-gray-400 hover:text-white text-sm transition-colors duration-200 flex items-center gap-1.5 group">
+                <span class="w-1 h-1 rounded-full bg-[#0980e4] group-hover:bg-[#f6c004] transition-colors"></span>
+                Small Projects
+              </a>
+            </li>
+            <li>
+              <a href="services.html#medium"
+                class="text-gray-400 hover:text-white text-sm transition-colors duration-200 flex items-center gap-1.5 group">
+                <span class="w-1 h-1 rounded-full bg-[#0980e4] group-hover:bg-[#f6c004] transition-colors"></span>
+                Medium Projects
+              </a>
+            </li>
+            <li>
+              <a href="services.html#large"
+                class="text-gray-400 hover:text-white text-sm transition-colors duration-200 flex items-center gap-1.5 group">
+                <span class="w-1 h-1 rounded-full bg-[#0980e4] group-hover:bg-[#f6c004] transition-colors"></span>
+                Large Projects
+              </a>
+            </li>
+            <li>
+              <a href="services.html#commercial"
+                class="text-gray-400 hover:text-white text-sm transition-colors duration-200 flex items-center gap-1.5 group">
+                <span class="w-1 h-1 rounded-full bg-[#0980e4] group-hover:bg-[#f6c004] transition-colors"></span>
+                Commercial Estimating
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        <div>
+          <h4 class="text-white font-semibold text-sm uppercase tracking-widest mb-5 pb-3 border-b border-white/10">
+            Get in Touch
+          </h4>
+          <ul class="space-y-4">
+            <li>
+              <a href="mailto:buildwithharryconstruct@gmail.com"
+                class="flex items-start gap-3 text-gray-400 hover:text-white text-sm transition-colors group">
+                <i data-lucide="mail"
+                  class="mt-0.5 text-[#0980e4] flex-shrink-0 group-hover:text-[#f6c004] transition-colors w-4 h-4"></i>
+                <span class="leading-relaxed">buildwithharryconstruct<br />@gmail.com</span>
+              </a>
+            </li>
+            <li>
+              <a href="tel:+447988527676"
+                class="flex items-center gap-3 text-gray-400 hover:text-white text-sm transition-colors group">
+                <i data-lucide="phone"
+                  class="text-[#0980e4] flex-shrink-0 group-hover:text-[#f6c004] transition-colors w-4 h-4"></i>
+                +44 7988 527676
+              </a>
+            </li>
+            <li>
+              <a href="tel:+447988013056"
+                class="flex items-center gap-3 text-gray-400 hover:text-white text-sm transition-colors group">
+                <i data-lucide="phone"
+                  class="text-[#0980e4] flex-shrink-0 group-hover:text-[#f6c004] transition-colors w-4 h-4"></i>
+                +44 7988 013056
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="border-t border-white/5">
+      <div
+        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 flex flex-col sm:flex-row items-center justify-between gap-3">
+        <p class="text-gray-600 text-xs">
+          © <span id="copyright-year">2026</span> Build with Harry. All rights reserved.
+        </p>
+        <!-- <div class="flex items-center gap-4">
+          <span class="text-gray-700 text-xs">Bluebeam Revu · PlanSwift · Custom AI Tools</span>
+        </div> -->
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Floating Widget -->
+  <a href="https://wa.me/+447988527676?text=Hi%20Harry%2C%20I%27m%20interested%20in%20your%20estimating%20services"
+    class="whatsapp-float" target="_blank" rel="noopener noreferrer">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden>
+      <path
+        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347" />
+    </svg>
+    <span>Chat on WhatsApp</span>
+  </a>
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>

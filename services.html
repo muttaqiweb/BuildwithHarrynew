@@ -1,0 +1,804 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Services | Build with Harry | UK Quantity Surveying & Estimating</title>
+  <meta name="description"
+    content="Professional material takeoffs and quantity surveying services in the UK. Small works, extensions, new builds, and commercial estimating." />
+  <meta name="keywords"
+    content="quantity surveying services, material takeoff UK, extension estimating, new build cost estimate, commercial BQ" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="images/favicon.ico" />
+  <link rel="shortcut icon" href="images/favicon.ico" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@700;800&display=swap"
+    rel="stylesheet" />
+
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body class="min-h-screen flex flex-col font-sans bg-[#F9FAFB] text-[#111827] antialiased">
+
+  <!-- NAVBAR -->
+  <header id="main-header"
+    class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-[#111827]/95 backdrop-blur-sm">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+
+        <!-- Logo -->
+        <a href="index.html" class="flex items-center gap-3 group flex-shrink-0">
+          <div class="relative">
+            <img src="images/sitelogo.png" alt="Build with Harry Logo" class="h-14 w-auto object-contain"
+              id="navbar-logo" />
+            <!-- Fallback Logo if PNG fails to load -->
+            <div id="navbar-logo-fallback" class="hidden items-center gap-2">
+              <div class="w-9 h-9 rounded bg-[#0980e4] flex items-center justify-center">
+                <i data-lucide="building-2" class="w-5 h-5 text-white"></i>
+              </div>
+            </div>
+          </div>
+          <!-- <div class="hidden sm:block">
+            <span
+              class="block text-white font-bold text-lg leading-none tracking-tight group-hover:text-[#f6c004] transition-colors duration-200">
+              Build with Harry
+            </span>
+            <span class="block text-[#0980e4] text-xs font-medium tracking-widest uppercase mt-0.5">
+              Quantity Surveying
+            </span>
+          </div> -->
+        </a>
+
+        <!-- Desktop Navigation -->
+        <div class="hidden lg:flex items-center gap-1">
+          <a href="index.html"
+            class="relative px-4 py-2 text-sm font-medium transition-all duration-200 rounded-sm group text-gray-300 hover:text-white">
+            Home
+            <span
+              class="absolute bottom-0 left-1/2 -translate-x-1/2 h-0.5 bg-[#f6c004] transition-all duration-200 w-0 group-hover:w-full"></span>
+          </a>
+          <a href="about.html"
+            class="relative px-4 py-2 text-sm font-medium transition-all duration-200 rounded-sm group text-gray-300 hover:text-white">
+            About
+            <span
+              class="absolute bottom-0 left-1/2 -translate-x-1/2 h-0.5 bg-[#f6c004] transition-all duration-200 w-0 group-hover:w-full"></span>
+          </a>
+          <a href="services.html"
+            class="relative px-4 py-2 text-sm font-medium transition-all duration-200 rounded-sm group text-[#f6c004]">
+            Services
+            <span
+              class="absolute bottom-0 left-1/2 -translate-x-1/2 h-0.5 bg-[#f6c004] transition-all duration-200 w-full"></span>
+          </a>
+          <a href="portfolio.html"
+            class="relative px-4 py-2 text-sm font-medium transition-all duration-200 rounded-sm group text-gray-300 hover:text-white">
+            Portfolio
+            <span
+              class="absolute bottom-0 left-1/2 -translate-x-1/2 h-0.5 bg-[#f6c004] transition-all duration-200 w-0 group-hover:w-full"></span>
+          </a>
+          <a href="contact.html"
+            class="relative px-4 py-2 text-sm font-medium transition-all duration-200 rounded-sm group text-gray-300 hover:text-white">
+            Contact
+            <span
+              class="absolute bottom-0 left-1/2 -translate-x-1/2 h-0.5 bg-[#f6c004] transition-all duration-200 w-0 group-hover:w-full"></span>
+          </a>
+        </div>
+
+        <!-- Desktop CTA -->
+        <div class="hidden lg:flex items-center gap-4">
+          <a href="tel:+447988527676"
+            class="inline-flex items-center gap-2 bg-[#f6c004] hover:bg-[#e0b000] text-black text-sm font-bold px-5 py-2.5 rounded transition-all duration-200 tracking-wide shadow-lg shadow-[#f6c004]/20 hover:shadow-[#f6c004]/30">
+            <!-- <i data-lucide="phone" class="w-3.5 h-3.5 text-black"></i> -->
+            Call us: +44 7988 527676
+          </a>
+        </div>
+
+        <!-- Mobile menu button -->
+        <button id="mobile-menu-btn" class="lg:hidden text-gray-300 hover:text-white p-2 rounded transition-colors"
+          aria-label="Toggle menu">
+          <i data-lucide="menu" id="menu-icon" class="w-6 h-6"></i>
+          <i data-lucide="x" id="close-icon" class="w-6 h-6 hidden"></i>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="lg:hidden hidden transition-all duration-300 overflow-hidden max-h-0 opacity-0">
+      <div class="bg-[#0d1421] border-t border-white/5 px-4 py-4 space-y-1">
+        <a href="index.html"
+          class="block px-4 py-3 text-sm font-medium rounded transition-all duration-200 text-gray-300 hover:text-white hover:bg-white/5">
+          Home
+        </a>
+        <a href="about.html"
+          class="block px-4 py-3 text-sm font-medium rounded transition-all duration-200 text-gray-300 hover:text-white hover:bg-white/5">
+          About
+        </a>
+        <a href="services.html"
+          class="block px-4 py-3 text-sm font-medium rounded transition-all duration-200 text-[#f6c004] bg-[#f6c004]/10">
+          Services
+        </a>
+        <a href="portfolio.html"
+          class="block px-4 py-3 text-sm font-medium rounded transition-all duration-200 text-gray-300 hover:text-white hover:bg-white/5">
+          Portfolio
+        </a>
+        <a href="contact.html"
+          class="block px-4 py-3 text-sm font-medium rounded transition-all duration-200 text-gray-300 hover:text-white hover:bg-white/5">
+          Contact
+        </a>
+        <div class="pt-3 border-t border-white/10 mt-3">
+          <a href="tel:+447988527676"
+            class="block bg-[#f6c004] hover:bg-[#e0b000] text-black text-sm font-bold px-5 py-3 rounded text-center transition-all duration-200">
+            Call us: +44 7988 527676
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main class="flex-1">
+
+    <!-- Page Header -->
+    <section class="bg-[#111827] pt-32 pb-16 relative overflow-hidden">
+      <div class="absolute inset-0 opacity-5"
+        style="background-image: url(&quot;data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E&quot;)">
+      </div>
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="flex items-center gap-3 mb-4">
+          <span class="h-px w-8 bg-[#f6c004]"></span>
+          <span class="text-[#f6c004] text-xs font-bold tracking-widest uppercase">Services</span>
+        </div>
+        <h1 class="text-4xl sm:text-5xl font-extrabold text-white leading-tight mb-4 max-w-3xl">
+          Quantity Surveying & Estimating Across Every Project Classification
+        </h1>
+        <p class="text-gray-400 text-lg max-w-2xl leading-relaxed">
+          From a single room renovation to a multi plot commercial development we deliver accurate, professional
+          material takeoffs that protect your margins and win you the job.
+        </p>
+      </div>
+    </section>
+
+    <!-- Process Bar -->
+    <section class="py-12 bg-white border-b border-gray-100">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-6">
+
+          <!-- Step 1 -->
+          <div class="flex items-start gap-4">
+            <div class="flex-shrink-0 w-10 h-10 rounded-lg bg-[#0980e4]/10 flex items-center justify-center">
+              <i data-lucide="file-text" class="text-[#0980e4] w-4.5 h-4.5"></i>
+            </div>
+            <div>
+              <div class="text-[#f6c004] text-xs font-bold mb-1">01</div>
+              <div class="text-[#111827] font-semibold text-sm mb-1">Upload Your Drawings</div>
+              <div class="text-gray-400 text-xs leading-relaxed">Submit plans via our secure upload form. PDF, DWG,
+                Revit we handle all formats.</div>
+            </div>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="flex items-start gap-4">
+            <div class="flex-shrink-0 w-10 h-10 rounded-lg bg-[#0980e4]/10 flex items-center justify-center">
+              <i data-lucide="clock" class="text-[#0980e4] w-4.5 h-4.5"></i>
+            </div>
+            <div>
+              <div class="text-[#f6c004] text-xs font-bold mb-1">02</div>
+              <div class="text-[#111827] font-semibold text-sm mb-1">48 Hour Turnaround</div>
+              <div class="text-gray-400 text-xs leading-relaxed">Our QS team begins your takeoff immediately upon
+                receipt.</div>
+            </div>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="flex items-start gap-4">
+            <div class="flex-shrink-0 w-10 h-10 rounded-lg bg-[#0980e4]/10 flex items-center justify-center">
+              <i data-lucide="shield-check" class="text-[#0980e4] w-4.5 h-4.5"></i>
+            </div>
+            <div>
+              <div class="text-[#f6c004] text-xs font-bold mb-1">03</div>
+              <div class="text-[#111827] font-semibold text-sm mb-1">Verified Accuracy</div>
+              <div class="text-gray-400 text-xs leading-relaxed">Every takeoff is cross checked against project
+                specifications.</div>
+            </div>
+          </div>
+
+          <!-- Step 4 -->
+          <div class="flex items-start gap-4">
+            <div class="flex-shrink-0 w-10 h-10 rounded-lg bg-[#0980e4]/10 flex items-center justify-center">
+              <i data-lucide="users" class="text-[#0980e4] w-4.5 h-4.5"></i>
+            </div>
+            <div>
+              <div class="text-[#f6c004] text-xs font-bold mb-1">04</div>
+              <div class="text-[#111827] font-semibold text-sm mb-1">Delivered to You</div>
+              <div class="text-gray-400 text-xs leading-relaxed">Receive a formatted, professional schedule of
+                quantities ready for tender.</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Project Type Cards -->
+    <section class="py-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+
+        <!-- Small Projects Card -->
+        <div id="small"
+          class="bg-white rounded-2xl border border-gray-100 overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300">
+          <div class="grid grid-cols-1 lg:grid-cols-5">
+            <!-- Accent Panel -->
+            <div class="lg:col-span-1 bg-[#0980e4] p-8 flex flex-col items-center justify-center text-center gap-4">
+              <div class="w-14 h-14 rounded-full bg-white/10 flex items-center justify-center mb-2">
+                <i data-lucide="hard-hat" class="text-white w-7 h-7"></i>
+              </div>
+              <div>
+                <div class="text-white/70 text-xs font-bold tracking-widest uppercase mb-1">
+                  Tradesmen & Homeowners
+                </div>
+                <div class="text-white font-extrabold text-xl leading-tight">Small Projects</div>
+              </div>
+            </div>
+
+            <!-- Content Panel -->
+            <div class="lg:col-span-4 p-8 lg:p-10">
+              <div class="mb-6">
+                <span class="text-xs font-bold tracking-widest uppercase mb-2 block text-[#0980e4]">
+                  Precise Takeoffs for Smaller Scale Works
+                </span>
+                <p class="text-gray-600 text-base leading-relaxed max-w-2xl">
+                  For smaller residential alterations and structural works, accuracy is just as critical. Under ordering
+                  materials causes costly delays; over ordering eats into your margin on slim jobs. We deliver line item
+                  precision on every small project.
+                </p>
+              </div>
+
+              <!-- Scope Grid -->
+              <div class="mb-6">
+                <h4 class="text-[#111827] font-bold text-sm uppercase tracking-wide mb-4">
+                  Typical Scope Covered:
+                </h4>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                  <div class="flex items-start gap-2.5">
+                    <i data-lucide="check-circle" class="mt-0.5 flex-shrink-0 text-[#0980e4] w-3.5 h-3.5"></i>
+                    <span class="text-gray-600 text-sm leading-snug">Internal structural alterations & room
+                      reconfigurations</span>
+                  </div>
+                  <div class="flex items-start gap-2.5">
+                    <i data-lucide="check-circle" class="mt-0.5 flex-shrink-0 text-[#0980e4] w-3.5 h-3.5"></i>
+                    <span class="text-gray-600 text-sm leading-snug">Structural wall & partition removals</span>
+                  </div>
+                  <div class="flex items-start gap-2.5">
+                    <i data-lucide="check-circle" class="mt-0.5 flex-shrink-0 text-[#0980e4] w-3.5 h-3.5"></i>
+                    <span class="text-gray-600 text-sm leading-snug">Chimney breast removal residential (single or
+                      stack)</span>
+                  </div>
+                  <div class="flex items-start gap-2.5">
+                    <i data-lucide="check-circle" class="mt-0.5 flex-shrink-0 text-[#0980e4] w-3.5 h-3.5"></i>
+                    <span class="text-gray-600 text-sm leading-snug">Single room full renovations (kitchen, bathroom,
+                      bedroom)</span>
+                  </div>
+                  <div class="flex items-start gap-2.5">
+                    <i data-lucide="check-circle" class="mt-0.5 flex-shrink-0 text-[#0980e4] w-3.5 h-3.5"></i>
+                    <span class="text-gray-600 text-sm leading-snug">Stud wall additions and door/window
+                      alterations</span>
+                  </div>
+                  <div class="flex items-start gap-2.5">
+                    <i data-lucide="check-circle" class="mt-0.5 flex-shrink-0 text-[#0980e4] w-3.5 h-3.5"></i>
+                    <span class="text-gray-600 text-sm leading-snug">Structural beam installations (RSJ / Universal
+                      Beam)</span>
+                  </div>
+                  <div class="flex items-start gap-2.5">
+                    <i data-lucide="check-circle" class="mt-0.5 flex-shrink-0 text-[#0980e4] w-3.5 h-3.5"></i>
+                    <span class="text-gray-600 text-sm leading-snug">Underpinning and foundation minor works</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Deliverable -->
+              <div class="bg-[#F9FAFB] border border-gray-100 rounded-xl p-5 flex items-start gap-3">
+                <i data-lucide="file-text" class="text-[#0980e4] mt-0.5 flex-shrink-0 w-4 h-4"></i>
+                <div>
+                  <span class="text-[#111827] font-semibold text-sm">What You Receive: </span>
+                  <span class="text-gray-500 text-sm leading-relaxed">A structured material schedule with item
+                    quantities, specification notes, and UK supplier referenced unit descriptions.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Medium Projects Card (Right-aligned accent panel) -->
+        <div id="medium"
+          class="bg-white rounded-2xl border border-gray-100 overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300">
+          <div class="grid grid-cols-1 lg:grid-cols-5 lg:grid-flow-dense">
+            <!-- Accent Panel (col 5) -->
+            <div
+              class="lg:col-span-1 lg:col-start-5 bg-[#f6c004] p-8 flex flex-col items-center justify-center text-center gap-4">
+              <div class="w-14 h-14 rounded-full bg-white/10 flex items-center justify-center mb-2">
+                <i data-lucide="ruler" class="text-white w-7 h-7"></i>
+              </div>
+              <div>
+                <div class="text-white/70 text-xs font-bold tracking-widest uppercase mb-1">
+                  Residential Builders
+                </div>
+                <div class="text-white font-extrabold text-xl leading-tight">Medium Projects</div>
+              </div>
+            </div>
+
+            <!-- Content Panel (cols 1-4) -->
+            <div class="lg:col-span-4 lg:col-start-1 p-8 lg:p-10">
+              <div class="mb-6">
+                <span class="text-xs font-bold tracking-widest uppercase mb-2 block text-[#e0a800]">
+                  Extension & Conversion Estimating
+                </span>
+                <p class="text-gray-600 text-base leading-relaxed max-w-2xl">
+                  Extensions and conversions are where material waste and budget creep are most common. Our takeoffs
+                  give residential builders the accurate material quantities needed to submit competitive, watertight
+                  tenders that protect your margin.
+                </p>
+              </div>
+
+              <!-- Scope Grid -->
+              <div class="mb-6">
+                <h4 class="text-[#111827] font-bold text-sm uppercase tracking-wide mb-4">
+                  Typical Scope Covered:
+                </h4>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                  <div class="flex items-start gap-2.5">
+                    <i data-lucide="check-circle" class="mt-0.5 flex-shrink-0 text-[#e0a800] w-3.5 h-3.5"></i>
+                    <span class="text-gray-600 text-sm leading-snug">Single storey rear & side extensions (up to
+                      50m²)</span>
+                  </div>
+                  <div class="flex items-start gap-2.5">
+                    <i data-lucide="check-circle" class="mt-0.5 flex-shrink-0 text-[#e0a800] w-3.5 h-3.5"></i>
+                    <span class="text-gray-600 text-sm leading-snug">Loft conversions dormer, Velux,
+                      hip to gable</span>
+                  </div>
+                  <div class="flex items-start gap-2.5">
+                    <i data-lucide="check-circle" class="mt-0.5 flex-shrink-0 text-[#e0a800] w-3.5 h-3.5"></i>
+                    <span class="text-gray-600 text-sm leading-snug">Garage conversions & outbuilding transitions</span>
+                  </div>
+                  <div class="flex items-start gap-2.5">
+                    <i data-lucide="check-circle" class="mt-0.5 flex-shrink-0 text-[#e0a800] w-3.5 h-3.5"></i>
+                    <span class="text-gray-600 text-sm leading-snug">Major internal structural alterations across
+                      multiple rooms</span>
+                  </div>
+                  <div class="flex items-start gap-2.5">
+                    <i data-lucide="check-circle" class="mt-0.5 flex-shrink-0 text-[#e0a800] w-3.5 h-3.5"></i>
+                    <span class="text-gray-600 text-sm leading-snug">Flat roof and pitched roof construction
+                      takeoffs</span>
+                  </div>
+                  <div class="flex items-start gap-2.5">
+                    <i data-lucide="check-circle" class="mt-0.5 flex-shrink-0 text-[#e0a800] w-3.5 h-3.5"></i>
+                    <span class="text-gray-600 text-sm leading-snug">Full structural frame quantification</span>
+                  </div>
+                  <div class="flex items-start gap-2.5">
+                    <i data-lucide="check-circle" class="mt-0.5 flex-shrink-0 text-[#e0a800] w-3.5 h-3.5"></i>
+                    <span class="text-gray-600 text-sm leading-snug">Ground floor extensions with party wall
+                      implications</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Deliverable -->
+              <div class="bg-[#F9FAFB] border border-gray-100 rounded-xl p-5 flex items-start gap-3">
+                <i data-lucide="file-text" class="text-[#0980e4] mt-0.5 flex-shrink-0 w-4 h-4"></i>
+                <div>
+                  <span class="text-[#111827] font-semibold text-sm">What You Receive: </span>
+                  <span class="text-gray-500 text-sm leading-relaxed">Full schedule of quantities broken by work package
+                   groundworks, structure, roof, internal ready for submission or subcontractor pricing.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Large Projects Card -->
+        <div id="large"
+          class="bg-white rounded-2xl border border-gray-100 overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300">
+          <div class="grid grid-cols-1 lg:grid-cols-5">
+            <!-- Accent Panel -->
+            <div class="lg:col-span-1 bg-[#111827] p-8 flex flex-col items-center justify-center text-center gap-4">
+              <div class="w-14 h-14 rounded-full bg-white/10 flex items-center justify-center mb-2">
+                <i data-lucide="building-2" class="text-white w-7 h-7"></i>
+              </div>
+              <div>
+                <div class="text-white/70 text-xs font-bold tracking-widest uppercase mb-1">
+                  Main Contractors
+                </div>
+                <div class="text-white font-extrabold text-xl leading-tight">Large Projects</div>
+              </div>
+            </div>
+
+            <!-- Content Panel -->
+            <div class="lg:col-span-4 p-8 lg:p-10">
+              <div class="mb-6">
+                <span class="text-xs font-bold tracking-widest uppercase mb-2 block text-[#0980e4]">
+                  Complex Multi Unit & Full Conversion Estimating
+                </span>
+                <p class="text-gray-600 text-base leading-relaxed max-w-2xl">
+                  For main contractors bidding on extensive residential developments, our takeoffs provide the granular
+                  detail your project team needs to control procurement, manage subcontractor scope, and submit credible
+                  tenders on large scale contracts.
+                </p>
+              </div>
+
+              <!-- Scope Grid -->
+              <div class="mb-6">
+                <h4 class="text-[#111827] font-bold text-sm uppercase tracking-wide mb-4">
+                  Typical Scope Covered:
+                </h4>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                  <div class="flex items-start gap-2.5">
+                    <i data-lucide="check-circle" class="mt-0.5 flex-shrink-0 text-[#0980e4] w-3.5 h-3.5"></i>
+                    <span class="text-gray-600 text-sm leading-snug">Major multi storey extensions (up to 4
+                      storeys)</span>
+                  </div>
+                  <div class="flex items-start gap-2.5">
+                    <i data-lucide="check-circle" class="mt-0.5 flex-shrink-0 text-[#0980e4] w-3.5 h-3.5"></i>
+                    <span class="text-gray-600 text-sm leading-snug">Full house conversions terraced, semi detached,
+                      detached</span>
+                  </div>
+                  <div class="flex items-start gap-2.5">
+                    <i data-lucide="check-circle" class="mt-0.5 flex-shrink-0 text-[#0980e4] w-3.5 h-3.5"></i>
+                    <span class="text-gray-600 text-sm leading-snug">New build residential units (single plot and
+                      multi plot)</span>
+                  </div>
+                  <div class="flex items-start gap-2.5">
+                    <i data-lucide="check-circle" class="mt-0.5 flex-shrink-0 text-[#0980e4] w-3.5 h-3.5"></i>
+                    <span class="text-gray-600 text-sm leading-snug">Complex structural renovations across entire
+                      buildings</span>
+                  </div>
+                  <div class="flex items-start gap-2.5">
+                    <i data-lucide="check-circle" class="mt-0.5 flex-shrink-0 text-[#0980e4] w-3.5 h-3.5"></i>
+                    <span class="text-gray-600 text-sm leading-snug">Basement conversions and below-ground
+                      structure</span>
+                  </div>
+                  <div class="flex items-start gap-2.5">
+                    <i data-lucide="check-circle" class="mt-0.5 flex-shrink-0 text-[#0980e4] w-3.5 h-3.5"></i>
+                    <span class="text-gray-600 text-sm leading-snug">Multi room high specification fit outs</span>
+                  </div>
+                  <div class="flex items-start gap-2.5">
+                    <i data-lucide="check-circle" class="mt-0.5 flex-shrink-0 text-[#0980e4] w-3.5 h-3.5"></i>
+                    <span class="text-gray-600 text-sm leading-snug">Detailed elemental breakdown for tender
+                      documentation</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Deliverable -->
+              <div class="bg-[#F9FAFB] border border-gray-100 rounded-xl p-5 flex items-start gap-3">
+                <i data-lucide="file-text" class="text-[#0980e4] mt-0.5 flex-shrink-0 w-4 h-4"></i>
+                <div>
+                  <span class="text-[#111827] font-semibold text-sm">What You Receive: </span>
+                  <span class="text-gray-500 text-sm leading-relaxed">Elemental cost plan structure, full schedule of
+                    quantities by trade/package, tender summary document, and procurement schedule.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Commercial Estimating Card (Right-aligned accent panel) -->
+        <div id="commercial"
+          class="bg-white rounded-2xl border border-gray-100 overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300">
+          <div class="grid grid-cols-1 lg:grid-cols-5 lg:grid-flow-dense">
+            <!-- Accent Panel (col 5) -->
+            <div
+              class="lg:col-span-1 lg:col-start-5 bg-[#0980e4] p-8 flex flex-col items-center justify-center text-center gap-4">
+              <div class="w-14 h-14 rounded-full bg-white/10 flex items-center justify-center mb-2">
+                <i data-lucide="clipboard-list" class="text-white w-7 h-7"></i>
+              </div>
+              <div>
+                <div class="text-white/70 text-xs font-bold tracking-widest uppercase mb-1">
+                  Commercial Developers
+                </div>
+                <div class="text-white font-extrabold text-xl leading-tight">Commercial Estimating</div>
+              </div>
+            </div>
+
+            <!-- Content Panel (cols 1-4) -->
+            <div class="lg:col-span-4 lg:col-start-1 p-8 lg:p-10">
+              <div class="mb-6">
+                <span class="text-xs font-bold tracking-widest uppercase mb-2 block text-[#0980e4]">
+                  Professional Commercial & Industrial Takeoffs
+                </span>
+                <p class="text-gray-600 text-base leading-relaxed max-w-2xl">
+                  Commercial projects demand a higher level of specification detail, phased delivery, and package based
+                  quantification. Our commercial estimating service is built for developers and main contractors working
+                  in the commercial sector.
+                </p>
+              </div>
+
+              <!-- Scope Grid -->
+              <div class="mb-6">
+                <h4 class="text-[#111827] font-bold text-sm uppercase tracking-wide mb-4">
+                  Typical Scope Covered:
+                </h4>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                  <div class="flex items-start gap-2.5">
+                    <i data-lucide="check-circle" class="mt-0.5 flex-shrink-0 text-[#0980e4] w-3.5 h-3.5"></i>
+                    <span class="text-gray-600 text-sm leading-snug">Office fit outs Cat A and Cat B
+                      specifications</span>
+                  </div>
+                  <div class="flex items-start gap-2.5">
+                    <i data-lucide="check-circle" class="mt-0.5 flex-shrink-0 text-[#0980e4] w-3.5 h-3.5"></i>
+                    <span class="text-gray-600 text-sm leading-snug">Retail unit conversions and shell & core
+                      fit outs</span>
+                  </div>
+                  <div class="flex items-start gap-2.5">
+                    <i data-lucide="check-circle" class="mt-0.5 flex-shrink-0 text-[#0980e4] w-3.5 h-3.5"></i>
+                    <span class="text-gray-600 text-sm leading-snug">Industrial units and warehouse structural
+                      frameworks</span>
+                  </div>
+                  <div class="flex items-start gap-2.5">
+                    <i data-lucide="check-circle" class="mt-0.5 flex-shrink-0 text-[#0980e4] w-3.5 h-3.5"></i>
+                    <span class="text-gray-600 text-sm leading-snug">Commercial structural steelwork
+                      quantification</span>
+                  </div>
+                  <div class="flex items-start gap-2.5">
+                    <i data-lucide="check-circle" class="mt-0.5 flex-shrink-0 text-[#0980e4] w-3.5 h-3.5"></i>
+                    <span class="text-gray-600 text-sm leading-snug">Mezzanine floors and internal platform
+                      structures</span>
+                  </div>
+                  <div class="flex items-start gap-2.5">
+                    <i data-lucide="check-circle" class="mt-0.5 flex-shrink-0 text-[#0980e4] w-3.5 h-3.5"></i>
+                    <span class="text-gray-600 text-sm leading-snug">Suspended ceilings, raised access floors
+                      (commercial)</span>
+                  </div>
+                  <div class="flex items-start gap-2.5">
+                    <i data-lucide="check-circle" class="mt-0.5 flex-shrink-0 text-[#0980e4] w-3.5 h-3.5"></i>
+                    <span class="text-gray-600 text-sm leading-snug">M&E coordination quantities for builders
+                      works</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Deliverable -->
+              <div class="bg-[#F9FAFB] border border-gray-100 rounded-xl p-5 flex items-start gap-3">
+                <i data-lucide="file-text" class="text-[#0980e4] mt-0.5 flex-shrink-0 w-4 h-4"></i>
+                <div>
+                  <span class="text-[#111827] font-semibold text-sm">What You Receive: </span>
+                  <span class="text-gray-500 text-sm leading-relaxed">Full commercial BQ (bill of quantities), phased
+                    delivery schedule, package split summary, and specification referenced item descriptions.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Guarantee Strip -->
+    <section class="py-14 bg-[#111827]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-8 text-center">
+          <div>
+            <div class="text-[#f6c004] text-4xl font-extrabold mb-1">48hrs</div>
+            <div class="text-white font-bold text-base mb-1">Standard Delivery</div>
+            <div class="text-gray-500 text-sm">From receipt of drawings</div>
+          </div>
+          <div>
+            <div class="text-[#f6c004] text-4xl font-extrabold mb-1">98%</div>
+            <div class="text-white font-bold text-base mb-1">Verified Accuracy</div>
+            <div class="text-gray-500 text-sm">AI cross checked output</div>
+          </div>
+          <div>
+            <div class="text-[#f6c004] text-4xl font-extrabold mb-1">2hrs</div>
+            <div class="text-white font-bold text-base mb-1">Initial Response</div>
+            <div class="text-gray-500 text-sm">On all project enquiries</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="py-16 bg-[#0980e4]">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h2 class="text-3xl font-extrabold text-white mb-4">
+          Every Project. Every Scale. One Professional Standard.
+        </h2>
+        <p class="text-blue-100 text-lg mb-8">
+          Submit your project drawings today and receive a full, professional material takeoff within 48 hours.
+        </p>
+        <a href="contact.html"
+          class="inline-flex items-center gap-2 bg-[#f6c004] hover:bg-[#e0b000] text-black font-bold px-10 py-4 rounded text-sm tracking-wide transition-all duration-200 shadow-xl">
+          Submit Your Project Brief
+          <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#0d1421] border-t border-white/5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-12">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+
+        <!-- Brand Column -->
+        <div class="lg:col-span-1">
+          <a href="index.html" class="inline-flex items-center gap-3 mb-5 group">
+            <!-- <img src="images/logo.png" alt="Build with Harry"
+              class="h-10 w-auto object-contain brightness-90 group-hover:brightness-100 transition-all"
+              id="footer-logo" /> -->
+            <div>
+              <span class="block text-white font-bold text-base leading-tight">
+                Build with Harry
+              </span>
+              <span class="block text-[#0980e4] text-xs font-medium tracking-widest uppercase">
+                QS & Estimating
+              </span>
+            </div>
+          </a>
+          <p class="text-gray-400 text-sm leading-relaxed mb-6">
+            Precision Estimating for UK Builders.
+            <br />
+            Accurate material takeoffs and quantity surveying so your quotes win jobs without eating into your
+            margins.
+          </p>
+          <div class="flex flex-wrap gap-2">
+            <span
+              class="bg-[#0980e4]/10 border border-[#0980e4]/20 text-[#0980e4] text-xs font-medium px-3 py-1.5 rounded-full">
+              500+ Projects
+            </span>
+            <span
+              class="bg-[#f6c004]/10 border border-[#f6c004]/20 text-[#f6c004] text-xs font-medium px-3 py-1.5 rounded-full">
+              98% Accuracy
+            </span>
+          </div>
+        </div>
+
+        <!-- Navigation -->
+        <div>
+          <h4 class="text-white font-semibold text-sm uppercase tracking-widest mb-5 pb-3 border-b border-white/10">
+            Navigation
+          </h4>
+          <ul class="space-y-3">
+            <li>
+              <a href="index.html"
+                class="text-gray-400 hover:text-white text-sm transition-colors duration-200 flex items-center gap-1.5 group">
+                <span class="w-1 h-1 rounded-full bg-[#0980e4] group-hover:bg-[#f6c004] transition-colors"></span>
+                Home
+              </a>
+            </li>
+            <li>
+              <a href="about.html"
+                class="text-gray-400 hover:text-white text-sm transition-colors duration-200 flex items-center gap-1.5 group">
+                <span class="w-1 h-1 rounded-full bg-[#0980e4] group-hover:bg-[#f6c004] transition-colors"></span>
+                About Us
+              </a>
+            </li>
+            <li>
+              <a href="services.html"
+                class="text-gray-400 hover:text-white text-sm transition-colors duration-200 flex items-center gap-1.5 group">
+                <span class="w-1 h-1 rounded-full bg-[#0980e4] group-hover:bg-[#f6c004] transition-colors"></span>
+                Services
+              </a>
+            </li>
+            <li>
+              <a href="portfolio.html"
+                class="text-gray-400 hover:text-white text-sm transition-colors duration-200 flex items-center gap-1.5 group">
+                <span class="w-1 h-1 rounded-full bg-[#0980e4] group-hover:bg-[#f6c004] transition-colors"></span>
+                Portfolio
+              </a>
+            </li>
+            <li>
+              <a href="contact.html"
+                class="text-gray-400 hover:text-white text-sm transition-colors duration-200 flex items-center gap-1.5 group">
+                <span class="w-1 h-1 rounded-full bg-[#0980e4] group-hover:bg-[#f6c004] transition-colors"></span>
+                Contact
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Services -->
+        <div>
+          <h4 class="text-white font-semibold text-sm uppercase tracking-widest mb-5 pb-3 border-b border-white/10">
+            Services
+          </h4>
+          <ul class="space-y-3">
+            <li>
+              <a href="services.html"
+                class="text-gray-400 hover:text-white text-sm transition-colors duration-200 flex items-center gap-1.5 group">
+                <span class="w-1 h-1 rounded-full bg-[#0980e4] group-hover:bg-[#f6c004] transition-colors"></span>
+                Small Projects
+              </a>
+            </li>
+            <li>
+              <a href="services.html#medium"
+                class="text-gray-400 hover:text-white text-sm transition-colors duration-200 flex items-center gap-1.5 group">
+                <span class="w-1 h-1 rounded-full bg-[#0980e4] group-hover:bg-[#f6c004] transition-colors"></span>
+                Medium Projects
+              </a>
+            </li>
+            <li>
+              <a href="services.html#large"
+                class="text-gray-400 hover:text-white text-sm transition-colors duration-200 flex items-center gap-1.5 group">
+                <span class="w-1 h-1 rounded-full bg-[#0980e4] group-hover:bg-[#f6c004] transition-colors"></span>
+                Large Projects
+              </a>
+            </li>
+            <li>
+              <a href="services.html#commercial"
+                class="text-gray-400 hover:text-white text-sm transition-colors duration-200 flex items-center gap-1.5 group">
+                <span class="w-1 h-1 rounded-full bg-[#0980e4] group-hover:bg-[#f6c004] transition-colors"></span>
+                Commercial Estimating
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        <div>
+          <h4 class="text-white font-semibold text-sm uppercase tracking-widest mb-5 pb-3 border-b border-white/10">
+            Get in Touch
+          </h4>
+          <ul class="space-y-4">
+            <li>
+              <a href="mailto:buildwithharryconstruct@gmail.com"
+                class="flex items-start gap-3 text-gray-400 hover:text-white text-sm transition-colors group">
+                <i data-lucide="mail"
+                  class="mt-0.5 text-[#0980e4] flex-shrink-0 group-hover:text-[#f6c004] transition-colors w-4 h-4"></i>
+                <span class="leading-relaxed">buildwithharryconstruct<br />@gmail.com</span>
+              </a>
+            </li>
+            <li>
+              <a href="tel:+447988527676"
+                class="flex items-center gap-3 text-gray-400 hover:text-white text-sm transition-colors group">
+                <i data-lucide="phone"
+                  class="text-[#0980e4] flex-shrink-0 group-hover:text-[#f6c004] transition-colors w-4 h-4"></i>
+                +44 7988 527676
+              </a>
+            </li>
+            <li>
+              <a href="tel:+447988013056"
+                class="flex items-center gap-3 text-gray-400 hover:text-white text-sm transition-colors group">
+                <i data-lucide="phone"
+                  class="text-[#0980e4] flex-shrink-0 group-hover:text-[#f6c004] transition-colors w-4 h-4"></i>
+                +44 7988 013056
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="border-t border-white/5">
+      <div
+        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 flex flex-col sm:flex-row items-center justify-between gap-3">
+        <p class="text-gray-600 text-xs">
+          © <span id="copyright-year">2026</span> Build with Harry. All rights reserved.
+        </p>
+        <!-- <div class="flex items-center gap-4">
+            <span class="text-gray-700 text-xs">Bluebeam Revu · PlanSwift · Custom AI Tools</span>
+          </div> -->
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Floating Widget -->
+  <a href="https://wa.me/+447988527676?text=Hi%20Harry%2C%20I%27m%20interested%20in%20your%20estimating%20services"
+    class="whatsapp-float" target="_blank" rel="noopener noreferrer">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden>
+      <path
+        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347" />
+    </svg>
+    <span>Chat on WhatsApp</span>
+  </a>
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>
